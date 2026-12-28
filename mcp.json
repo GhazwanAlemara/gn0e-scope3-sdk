@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gn0e-scope3": {
+      "command": "node",
+      "args": ["bin/gn0e-scope3.js", "mcp-stdio"]
+    }
+  }
+}
