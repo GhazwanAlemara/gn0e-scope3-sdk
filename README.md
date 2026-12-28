@@ -9,11 +9,11 @@ Open-source, zero-dependency Node.js SDK, CLI, and stdio Model Context Protocol 
 ## Quick Start
 
 ```bash
-npx gn0e-scope3-sdk demo
-npx gn0e-scope3-sdk logistics --weight-kg 12000 --distance-km 850 --method road
-npx gn0e-scope3-sdk flight --passengers 2 --distance-km 6500 --cabin business
-npx gn0e-scope3-sdk cloud --hours 10000 --provider gcp
-npx gn0e-scope3-sdk quote --tonnes 5.5 --type reforestation
+npx -y github:GhazwanAlemara/gn0e-scope3-sdk demo
+npx -y github:GhazwanAlemara/gn0e-scope3-sdk logistics --weight-kg 12000 --distance-km 850 --method road
+npx -y github:GhazwanAlemara/gn0e-scope3-sdk flight --passengers 2 --distance-km 6500 --cabin business
+npx -y github:GhazwanAlemara/gn0e-scope3-sdk cloud --hours 10000 --provider gcp
+npx -y github:GhazwanAlemara/gn0e-scope3-sdk quote --tonnes 5.5 --type reforestation
 ```
 
 ## MCP Client Configuration
@@ -23,7 +23,7 @@ npx gn0e-scope3-sdk quote --tonnes 5.5 --type reforestation
   "mcpServers": {
     "gn0e-scope3": {
       "command": "npx",
-      "args": ["-y", "gn0e-scope3-sdk", "mcp-stdio"]
+      "args": ["-y", "github:GhazwanAlemara/gn0e-scope3-sdk", "mcp-stdio"]
     }
   }
 }
