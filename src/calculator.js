@@ -131,7 +131,7 @@ export function quoteUnCerOffset(tonnes_co2e, project_type = "reforestation") {
       "Paris Agreement Article 6",
       "Gold Standard Verified Emission Reductions",
     ],
-    retirement_url: "https://www.gn0e.com",
+    retirement_url: "https://gn0e.com",
     status: "ESTIMATE_ONLY_RETIRE_ON_GN0E",
   };
 }

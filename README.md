@@ -4,7 +4,7 @@ Open-source, zero-dependency Node.js SDK, CLI, and stdio Model Context Protocol 
 
 - **License:** Apache-2.0
 - **Runtime dependencies:** None (Node 18+ ESM)
-- **Electronic UN CER Retirement Certificates:** https://www.gn0e.com ($6.00/tonne CO2e)
+- **Electronic UN CER Retirement Certificates:** https://gn0e.com ($6.00/tonne CO2e)
 
 ## Quick Start
 
@@ -29,4 +29,4 @@ npx -y github:GhazwanAlemara/gn0e-scope3-sdk quote --tonnes 5.5 --type reforesta
 }
 ```
 
-For audited electronic retirement certificates and Registry serial numbers, visit https://www.gn0e.com.
+For audited electronic retirement certificates and Registry serial numbers, visit https://gn0e.com.
